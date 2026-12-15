@@ -1,8 +1,8 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Hi!+I%27m+Christian+Felipe+Carvalho+%F0%9F%91%8B;Full+Stack+Developer;Systems+Integration+Specialist;Tech+Lead+%26+SaaS+Builder)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Hi!+I%27m+Christian+Felipe+Carvalho+%F0%9F%91%8B;Senior+Full+Stack+Engineer;Systems+Integration+Specialist;Tech+Lead+%26+SaaS+Builder)](https://git.io/typing-svg)
 
-**Full Stack Developer · Systems Integration Specialist · Tech Lead**<br>
+**Senior Full Stack Engineer · Systems Integration · Tech Lead**<br>
 📍 Santa Catarina, Brazil · 🌎 Open to remote work
 
 </div>
@@ -58,7 +58,7 @@ I build reliable software that connects systems and turns business processes int
 
 <br>
 
-**Desenvolvedor Full Stack · Especialista em Integração de Sistemas · Tech Lead**
+**Desenvolvedor Full Stack Sênior · Integração de Sistemas · Tech Lead**
 
 Desenvolvo software confiável que conecta sistemas e transforma processos de negócio em produtos.
 
